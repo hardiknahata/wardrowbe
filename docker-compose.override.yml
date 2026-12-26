@@ -1,0 +1,11 @@
+# Pins Wardrowbe to a release instead of "latest". Docker Compose reads this file automatically.
+# To change version, follow personal/UPDATING.md.
+services:
+  backend:
+    image: &backend ghcr.io/anyesh/wardrowbe:backend-1.16.0
+  worker:
+    image: *backend
+  image-worker:
+    image: *backend
+  frontend:
+    image: ghcr.io/anyesh/wardrowbe:frontend-1.16.0

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.hardiknahata.wardrowbe-backup</string>
+  <!-- Checks every hour (and after waking from sleep), but makes only one backup a day. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/Caskroom/miniforge/base/envs/py312/bin/python</string>
+    <string>-B</string>
+    <string>/Users/hardiknahata/Library/Mobile Documents/com~apple~CloudDocs/Documents/Projects/wardrowbe/personal/backup.py</string>
+    <string>run</string>
+    <string>--if-needed</string>
+  </array>
+  <key>StartCalendarInterval</key><dict><key>Minute</key><integer>17</integer></dict>
+  <key>StandardOutPath</key><string>/Users/hardiknahata/Library/Logs/wardrowbe-backup.log</string>
+  <key>StandardErrorPath</key><string>/Users/hardiknahata/Library/Logs/wardrowbe-backup.log</string>
+</dict>
+</plist>
